@@ -1,2 +1,2 @@
 # Tema 1
-### Arquitectura Cliente-Servidor
+## Arquitectura Cliente-Servidor
